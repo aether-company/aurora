@@ -1,0 +1,6 @@
+{
+  "sample_rate": 16000,
+  "duration": 3.0,
+  "n_mfcc": 40,
+  "max_len": 300
+}
